@@ -1,0 +1,17 @@
+// Static site served by Cloudflare Workers (static assets). Deploy: npx wrangler deploy
+{
+  "name": "portfolio",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "assets": {
+    "directory": "./",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "routes": [
+    {
+      "pattern": "saumya.eu",
+      "custom_domain": true
+    }
+  ]
+}
